@@ -1,0 +1,33 @@
+.ota{
+
+
+}
+
+header{
+    display: flex;
+    justify-content: space-around;
+}
+.d{
+text-align: center;
+}
+
+
+.ota2{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin-top: 150px;
+    
+}
+
+.box1{
+    width: 350px;
+    height: 350px;
+    background-color: rgb(244, 9, 9);
+display: flex;
+justify-content: center;
+align-items: center;
+color: white;
+width: 50xp;
+font-size: 80px;
+}
